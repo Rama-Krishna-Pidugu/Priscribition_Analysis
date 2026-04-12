@@ -1,0 +1,8 @@
+streamlit
+pandas
+torch
+torchvision
+torchaudio
+easyocr
+timm
+pillow

@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.claude
+# Environments
+venv/
+ENV/
+env/
+
+# Weights and Data
+best_model_v2.pth
+database/*.xlsx
+database/*.xml
+full_database.xml
+
+# Dependencies
+node_modules/
+
+# Documentation
+/docs/
+
+# Streamlit
+.streamlit/
+
+# OS files
+.DS_Store
+Thumbs.db
